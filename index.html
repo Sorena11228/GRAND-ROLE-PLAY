@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand RP</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Orbitron,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f0f0f,#1a0000);
+color:white;
+overflow-x:hidden;
+}
+
+/* INTRO */
+
+#intro{
+position:fixed;
+inset:0;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+flex-direction:column;
+z-index:9999;
+animation:fadeOut 1.2s ease forwards;
+animation-delay:3.5s;
+}
+
+#intro h1{
+font-size:3.2rem;
+color:red;
+font-weight:900;
+text-shadow:0 0 25px red;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:rgba(0,0,0,.9);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+color:red;
+font-size:2rem;
+font-weight:900;
+}
+
+/* MENU */
+
+.menu-btn{
+font-size:2rem;
+cursor:pointer;
+color:white;
+}
+
+#menu{
+position:fixed;
+top:0;
+right:-320px;
+width:300px;
+height:100%;
+background:black;
+padding:90px 30px;
+transition:.5s cubic-bezier(.68,-0.55,.27,1.55);
+z-index:999;
+}
+
+#menu.active{
+right:0;
+}
+
+#menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:15px 0;
+border-bottom:1px solid #222;
+}
+
+#menu a:hover{
+color:red;
+padding-right:10px;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding-top:120px;
+}
+
+.ip-box{
+margin-top:20px;
+border:2px solid red;
+padding:12px 30px;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+/* COPY TOAST */
+
+.copy-toast{
+position:fixed;
+bottom:40px;
+left:50%;
+transform:translateX(-50%) scale(0.8);
+background:red;
+color:white;
+padding:15px 30px;
+border-radius:40px;
+opacity:0;
+visibility:hidden;
+transition:.4s;
+z-index:9999;
+}
+
+.copy-toast.show{
+opacity:1;
+visibility:visible;
+transform:translateX(-50%) scale(1);
+}
+
+/* DOWNLOAD */
+
+.download-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:linear-gradient(45deg,red,darkred);
+border-radius:40px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 20px red;
+transition:.3s;
+}
+
+.download-btn:hover{
+transform:scale(1.08);
+}
+
+/* GRID */
+
+section{
+padding:100px 8%;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,0,0,.1);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,0,0,.3);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px red;
+}
+
+footer{
+background:black;
+padding:25px;
+text-align:center;
+border-top:1px solid red;
+}
+
+/* ANIMATION */
+
+@keyframes fadeOut{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+<h1>Grand RP Presents</h1>
+</div>
+
+<!-- HEADER -->
+<header>
+<div class="logo">GRAND RP</div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- MENU -->
+<div id="menu">
+<a href="#home">خانه</a>
+<a href="#rules">قوانین</a>
+<a href="#team">تیم مدیریت</a>
+<a href="https://t.me/Grp_offcial">Telegram</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<h1>Grand Roleplay</h1>
+
+<div class="ip-box" onclick="copyIP()">
+5.57.37.155:4321
+</div>
+
+<a class="download-btn"
+href="https://play.google.com/store/apps/details?id=ru.unisamp_mobile.launcher"
+target="_blank">
+
+دانلود لانچر
+
+</a>
+
+</section>
+
+<!-- RULES -->
+<section id="rules">
+<h2>قوانین سرور</h2>
+
+<div class="grid">
+
+<div class="card"><h3>RP</h3><p>زندگی واقعی در بازی.</p></div>
+<div class="card"><h3>Non RP</h3><p>رفتار غیرواقعی.</p></div>
+<div class="card"><h3>OSK</h3><p>توهین و فحاشی.</p></div>
+<div class="card"><h3>FRP</h3><p>بی‌ارزش کردن جان شخصیت.</p></div>
+<div class="card"><h3>PG</h3><p>استفاده از چیت.</p></div>
+<div class="card"><h3>SK</h3><p>کشتن در اسپاون.</p></div>
+<div class="card"><h3>VDM</h3><p>زیر گرفتن با ماشین.</p></div>
+<div class="card"><h3>DM</h3><p>کشتن بدون دلیل.</p></div>
+<div class="card"><h3>MG</h3><p>استفاده از اطلاعات خارج بازی.</p></div>
+
+</div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+<h2>تیم مدیریت</h2>
+
+<div class="grid">
+
+<div class="card"><h3>Owner</h3><p>Hami</p></div>
+<div class="card"><h3>Head Admin</h3><p>Hossein</p></div>
+<div class="card"><h3>Head Admin</h3><p>Sajad</p></div>
+<div class="card"><h3>Support</h3><p>Sorena</p></div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Grand RP
+</footer>
+
+<!-- COPY TOAST -->
+<div id="copyToast" class="copy-toast">🔥 IP کپی شد</div>
+
+<script>
+
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("active");
+}
+
+function copyIP(){
+navigator.clipboard.writeText("5.57.37.155:4321");
+
+let toast=document.getElementById("copyToast");
+toast.classList.add("show");
+
+setTimeout(()=>{
+toast.classList.remove("show");
+},2000);
+}
+
+</script>
+
+</body>
+</html>
